@@ -1,7 +1,6 @@
 import TopBar from '../components/TopBar';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
-import Metrics from '../components/Metrics';
 import Cabinet from '../components/Cabinet';
 import Showreel from '../components/Showreel';
 import Pairing from '../components/Pairing';
@@ -22,7 +21,6 @@ export default function HomePage() {
         <section className="hero" id="home">
           <Hero />
         </section>
-        <Metrics />
         <Pairing />
         <Wholesale />
         <Cabinet />
